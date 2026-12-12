@@ -1,0 +1,6 @@
+{
+  "name": "APK Forge — Web to Android APK Studio",
+  "description": "Inspect web apps like Sundrift and package them into ready-to-build Android APK projects with adaptive mipmap icons, WebView/TWA/Capacitor configs, and automated cloud APK build workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
